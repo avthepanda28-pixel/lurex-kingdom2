@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>🎃 Lurex Kingdom — Halloween Realm 👻</title>
+    <title>🎄 Lurex Kingdom — Winter Royale ❄️</title>
 
     <meta
         name="description"
-        content="Enter Lurex Kingdom — a haunted royal Roblox community built around events, rewards, creativity and community. 🎃👻"
+        content="Enter Lurex Kingdom — a winter-lit royal Roblox community built around events, rewards, creativity and community. 🎄❄️"
     >
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,37 +26,33 @@
         ========================================================= */
 
         :root {
-            --gold: #ff7518;
-            --gold-light: #ffb347;
-            --gold-bright: #fff0d0;
-            --gold-dark: #8f3200;
-            --purple: #8b5cf6;
-            --purple-dark: #2b123f;
-
-            --black: #030201;
-            --black-2: #080604;
-            --black-3: #0e0b07;
-
-            --text: #eee3c7;
-            --muted: #8d826b;
-
-            --border: rgba(255, 117, 24, .20);
-
-            --shadow:
-                0 20px 70px rgba(0, 0, 0, .65);
-
-            --glow:
-                0 0 35px rgba(255, 117, 24, .16);
+            --gold: #d6a84f;
+            --gold-light: #f5d98b;
+            --gold-bright: #fff8e8;
+            --gold-dark: #805d25;
+            --purple: #9bb8e8;
+            --purple-dark: #182642;
+            --black: #080f20;
+            --black-2: #101a30;
+            --black-3: #1a2942;
+            --text: #f4f0e4;
+            --muted: #aebbd0;
+            --border: rgba(214, 168, 79, .25);
+            --shadow: 0 24px 75px rgba(0, 0, 0, .48);
+            --glow: 0 0 38px rgba(245, 217, 139, .18);
+            --pine: #263b43;
+            --cranberry: #b9475a;
+            --ice: #e4efff;
         }
 
 
 
         /* =========================================================
-           HALLOWEEN ATMOSPHERE 🎃👻🕷️
+           CHRISTMAS ATMOSPHERE 🎄❄️✨
         ========================================================= */
 
         body::after {
-            content: "🎃   🕷️   👻   🦇   🕸️";
+            content: "🎄   ✨   ❄️   🦌   🎁";
             position: fixed;
             inset: 0;
             pointer-events: none;
@@ -67,17 +63,17 @@
             padding-top: 92px;
             font-size: 22px;
             opacity: .18;
-            filter: drop-shadow(0 0 10px rgba(255,117,24,.45));
-            animation: spookyFloat 8s ease-in-out infinite;
+            filter: drop-shadow(0 0 10px rgba(245,217,139,.55));
+            animation: snowyFloat 8s ease-in-out infinite;
             white-space: pre;
         }
 
-        @keyframes spookyFloat {
+        @keyframes snowyFloat {
             0%, 100% { transform: translateY(0) rotate(-1deg); opacity: .14; }
             50% { transform: translateY(12px) rotate(1deg); opacity: .28; }
         }
 
-        .halloween-bats {
+        .christmas-bats {
             position: fixed;
             top: 82px;
             right: 3vw;
@@ -85,16 +81,16 @@
             pointer-events: none;
             font-size: 25px;
             letter-spacing: 12px;
-            animation: batFlight 5s ease-in-out infinite;
+            animation: reindeerDrift 5s ease-in-out infinite;
             filter: drop-shadow(0 0 12px rgba(139,92,246,.55));
         }
 
-        @keyframes batFlight {
+        @keyframes reindeerDrift {
             0%,100% { transform: translate(0,0) rotate(0); }
             50% { transform: translate(-22px,14px) rotate(-3deg); }
         }
 
-        .halloween-vignette {
+        .christmas-vignette {
             position: fixed;
             inset: 0;
             pointer-events: none;
@@ -103,12 +99,12 @@
                         inset 0 0 80px rgba(255, 85, 0, .10);
         }
 
-        .spooky {
-            text-shadow: 0 0 14px rgba(255,117,24,.45),
+        .snowy {
+            text-shadow: 0 0 14px rgba(245,217,139,.55),
                          0 0 28px rgba(139,92,246,.22);
         }
 
-        .pumpkin {
+        .ornament {
             display: inline-block;
             filter: drop-shadow(0 0 10px rgba(255,117,24,.55));
         }
@@ -131,12 +127,12 @@
             background:
                 radial-gradient(
                     circle at 50% -10%,
-                    rgba(255,117,24, .14),
+                    rgba(73,108,165,.26),
                     transparent 35%
                 ),
                 radial-gradient(
                     circle at 15% 45%,
-                    rgba(139,92,246,.08),
+                    rgba(168,46,60,.10),
                     transparent 30%
                 ),
                 var(--black);
@@ -150,7 +146,7 @@
 
         ::selection {
             background: var(--gold);
-            color: #050403;
+            color: #111a2d;
         }
 
         a {
@@ -216,7 +212,7 @@
             background:
                 radial-gradient(
                     circle,
-                    rgba(255,117,24,.085),
+                    rgba(190,215,255,.13),
                     transparent 65%
                 );
 
@@ -232,7 +228,7 @@
 
 
         /* =========================================================
-           GOLD DUST
+           SNOWFALL
         ========================================================= */
 
         #dust {
@@ -314,14 +310,14 @@
             background:
                 linear-gradient(
                     to bottom,
-                    rgba(3,2,1,.92),
-                    rgba(3,2,1,.60)
+                    rgba(7,12,26,.94),
+                    rgba(7,12,26,.68)
                 );
 
             backdrop-filter: blur(16px);
 
             border-bottom:
-                1px solid rgba(255,117,24,.10);
+                1px solid rgba(245,217,139,.13);
 
             z-index: 1000;
         }
@@ -389,7 +385,7 @@
                 var(--gold);
 
             background:
-                rgba(255,117,24,.08);
+                rgba(91,125,180,.13);
 
             color:
                 var(--gold-light) !important;
@@ -402,11 +398,11 @@
         .nav-discord:hover {
             background: var(--gold);
 
-            color: #080604 !important;
+            color: #17233a !important;
 
             box-shadow:
                 0 0 30px
-                rgba(255,117,24,.25);
+                rgba(245,217,139,.28);
         }
 
 
@@ -519,7 +515,7 @@
                 linear-gradient(
                     90deg,
                     transparent,
-                    rgba(255,117,24,.75)
+                    rgba(245,217,139,.75)
                 );
         }
 
@@ -527,7 +523,7 @@
             background:
                 linear-gradient(
                     90deg,
-                    rgba(255,117,24,.75),
+                    rgba(245,217,139,.75),
                     transparent
                 );
         }
@@ -565,7 +561,7 @@
             background:
                 radial-gradient(
                     circle,
-                    rgba(255,117,24,.12),
+                    rgba(91,125,180,.20),
                     transparent 65%
                 );
 
@@ -595,7 +591,7 @@
 
             border:
                 1px solid
-                rgba(255,117,24,.13);
+                rgba(245,217,139,.20);
 
             border-radius: 50%;
 
@@ -615,7 +611,7 @@
 
             border:
                 1px dashed
-                rgba(255,117,24,.11);
+                rgba(190,215,255,.15);
         }
 
         .hero-ring::after {
@@ -669,7 +665,7 @@
             color: var(--gold-bright);
 
             text-shadow:
-                0 0 30px rgba(255,117,24,.12),
+                0 0 30px rgba(91,125,180,.20),
                 0 10px 50px rgba(0,0,0,.9);
 
             animation:
@@ -788,7 +784,7 @@
         }
 
         .btn-gold {
-            color: #090704;
+            color: #111a2d;
 
             background:
                 linear-gradient(
@@ -799,13 +795,13 @@
 
             box-shadow:
                 0 10px 35px
-                rgba(255,117,24,.16);
+                rgba(245,217,139,.16);
         }
 
         .btn-gold:hover {
             box-shadow:
                 0 15px 50px
-                rgba(255,117,24,.30);
+                rgba(245,217,139,.34);
         }
 
         .btn-outline {
@@ -813,10 +809,10 @@
 
             border:
                 1px solid
-                rgba(255,117,24,.45);
+                rgba(245,217,139,.55);
 
             background:
-                rgba(255,117,24,.03);
+                rgba(91,125,180,.08);
         }
 
         .btn-outline:hover {
@@ -915,7 +911,7 @@
             background:
                 linear-gradient(
                     135deg,
-                    rgba(255,117,24,.065),
+                    rgba(91,125,180,.13),
                     rgba(255,255,255,.015)
                 );
 
@@ -987,7 +983,7 @@
                 translateY(-7px);
 
             border-color:
-                rgba(255,117,24,.35);
+                rgba(245,217,139,.40);
         }
 
         .stat-number {
@@ -1043,7 +1039,7 @@
                 linear-gradient(
                     145deg,
                     rgba(255,255,255,.035),
-                    rgba(255,117,24,.015)
+                    rgba(220,248,240,.025)
                 );
 
             transition:
@@ -1057,7 +1053,7 @@
                 translateY(-12px);
 
             border-color:
-                rgba(255,117,24,.45);
+                rgba(245,217,139,.55);
 
             box-shadow:
                 0 30px 70px
@@ -1080,7 +1076,7 @@
             background:
                 radial-gradient(
                     circle,
-                    rgba(255,117,24,.12),
+                    rgba(91,125,180,.20),
                     transparent 70%
                 );
         }
@@ -1116,7 +1112,7 @@
             top: 25px;
 
             color:
-                rgba(255,117,24,.15);
+                rgba(245,217,139,.22);
 
             font-family: "Cinzel", serif;
 
@@ -1135,7 +1131,7 @@
                 linear-gradient(
                     180deg,
                     transparent,
-                    rgba(255,117,24,.025),
+                    rgba(91,125,180,.055),
                     transparent
                 );
         }
@@ -1171,7 +1167,7 @@
                 translateY(-8px);
 
             border-color:
-                rgba(255,117,24,.35);
+                rgba(245,217,139,.40);
         }
 
         .treasury-icon {
@@ -1200,7 +1196,7 @@
 
 
         /* =========================================================
-           🎃 EVENTS
+           🎄 EVENTS
         ========================================================= */
 
         .events-list {
@@ -1234,7 +1230,7 @@
             padding-left: 15px;
 
             background:
-                rgba(255,117,24,.025);
+                rgba(91,125,180,.055);
         }
 
         .event-date {
@@ -1266,7 +1262,7 @@
         .event-tag {
             border:
                 1px solid
-                rgba(255,117,24,.2);
+                rgba(245,217,139,.24);
 
             padding: 7px 12px;
 
@@ -1301,7 +1297,7 @@
                     rgba(255,117,24,.07),
                     transparent 40%
                 ),
-                #050403;
+                #111a2d;
 
             overflow: hidden;
         }
@@ -1315,12 +1311,12 @@
 
             background-image:
                 linear-gradient(
-                    rgba(255,117,24,.06) 1px,
+                    rgba(190,215,255,.08) 1px,
                     transparent 1px
                 ),
                 linear-gradient(
                     90deg,
-                    rgba(255,117,24,.06) 1px,
+                    rgba(190,215,255,.08) 1px,
                     transparent 1px
                 );
 
@@ -1341,7 +1337,7 @@
 
             border:
                 1px solid
-                rgba(255,117,24,.25);
+                rgba(245,217,139,.28);
 
             border-radius: 50%;
         }
@@ -1356,7 +1352,7 @@
 
             border:
                 1px dashed
-                rgba(255,117,24,.15);
+                rgba(245,217,139,.22);
 
             border-radius: 50%;
         }
@@ -1396,18 +1392,18 @@
 
             border:
                 1px solid
-                rgba(255,117,24,.7);
+                rgba(245,217,139,.78);
 
             background:
                 radial-gradient(
                     circle,
                     rgba(255,117,24,.18),
-                    #080604
+                    #17233a
                 );
 
             box-shadow:
                 0 0 60px
-                rgba(255,117,24,.15);
+                rgba(245,217,139,.22);
         }
 
         .map-point {
@@ -1440,7 +1436,7 @@
 
             box-shadow:
                 0 0 15px
-                rgba(255,117,24,.7);
+                rgba(245,217,139,.78);
         }
 
         .point-one {
@@ -1516,7 +1512,7 @@
                 linear-gradient(
                     150deg,
                     rgba(255,255,255,.025),
-                    rgba(255,117,24,.015)
+                    rgba(220,248,240,.025)
                 );
 
             overflow: hidden;
@@ -1597,7 +1593,7 @@
 
             border:
                 1px dashed
-                rgba(255,117,24,.12);
+                rgba(91,125,180,.20);
 
             border-radius: 50%;
         }
@@ -1620,11 +1616,11 @@
 
             border:
                 3px solid
-                #0a0805;
+                #111a2d;
 
             box-shadow:
                 0 0 30px
-                rgba(255,117,24,.12);
+                rgba(91,125,180,.20);
         }
 
         .leader-role {
@@ -1697,7 +1693,7 @@
 
             border:
                 1px solid
-                rgba(255,117,24,.30);
+                rgba(245,217,139,.34);
 
             background:
                 linear-gradient(
@@ -1749,7 +1745,7 @@
                 0 35px 90px
                 rgba(0,0,0,.55),
                 0 0 40px
-                rgba(255,117,24,.08);
+                rgba(91,125,180,.13);
         }
 
         .spectator-card .leader-pfp {
@@ -1826,7 +1822,7 @@
             background:
                 radial-gradient(
                     circle,
-                    rgba(255,117,24,.12),
+                    rgba(91,125,180,.20),
                     transparent 65%
                 );
         }
@@ -1841,7 +1837,7 @@
 
             border:
                 1px dashed
-                rgba(255,117,24,.25);
+                rgba(245,217,139,.28);
 
             border-radius: 50%;
 
@@ -1896,7 +1892,7 @@
 
             border:
                 4px solid
-                #080604;
+                #17233a;
         }
 
         .designer-info {
@@ -1967,7 +1963,7 @@
 
             border:
                 1px solid
-                rgba(255,117,24,.2);
+                rgba(245,217,139,.24);
 
             color: #a99b7b;
 
@@ -1987,7 +1983,7 @@
                 rgba(255,117,24,.55);
 
             background:
-                rgba(255,117,24,.05);
+                rgba(31,116,85,.10);
 
             transform:
                 translateY(-3px);
@@ -2046,7 +2042,7 @@
 
             box-shadow:
                 0 0 50px
-                rgba(255,117,24,.12);
+                rgba(91,125,180,.20);
         }
 
         .bot-pfp img {
@@ -2165,7 +2161,7 @@
             background:
                 radial-gradient(
                     circle,
-                    rgba(255,117,24,.10),
+                    rgba(245,217,139,.13),
                     transparent 65%
                 );
         }
@@ -2436,14 +2432,342 @@
 
         }
 
+
+        /* =========================================================
+           THE NEW CHRISTMAS BASE — WINTER VILLAGE EXPERIENCE
+        ========================================================= */
+        body {
+            background:
+                radial-gradient(ellipse at 50% 0%, rgba(37,132,99,.34), transparent 42%),
+                radial-gradient(ellipse at 8% 55%, rgba(168,46,60,.12), transparent 30%),
+                linear-gradient(180deg, #061512 0%, #081d19 48%, #061411 100%);
+        }
+        body::before {
+            background-image:
+                linear-gradient(rgba(222,248,240,.025) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(222,248,240,.025) 1px, transparent 1px);
+            background-size: 92px 92px;
+            opacity: .45;
+        }
+        nav {
+            background: linear-gradient(180deg, rgba(4,18,15,.96), rgba(6,25,20,.82));
+            border-bottom: 1px solid rgba(245,217,139,.22);
+            box-shadow: 0 12px 45px rgba(0,0,0,.22);
+        }
+        .nav-discord, .btn-gold {
+            background: linear-gradient(135deg, #f5d98b, #c99a3c 55%, #a82e3c);
+            color: #10231c !important;
+            border-color: rgba(255,239,194,.65);
+        }
+        .nav-discord:hover, .btn-gold:hover {
+            box-shadow: 0 12px 45px rgba(245,217,139,.24), 0 0 35px rgba(168,46,60,.18);
+        }
+        .btn-outline {
+            border-color: rgba(223,248,243,.42);
+            color: #e3f7ef;
+            background: rgba(16,61,50,.35);
+        }
+        .hero {
+            min-height: 940px;
+            isolation: isolate;
+            padding-top: 150px;
+            background: linear-gradient(180deg, rgba(3,16,13,.08), rgba(4,18,15,.3) 68%, #111a2d 100%);
+        }
+        .hero::before {
+            width: 1000px; height: 1000px;
+            background: radial-gradient(circle, rgba(31,116,85,.28), rgba(168,46,60,.08) 42%, transparent 68%);
+            z-index: -1;
+        }
+        .hero-ring { opacity: .32; border-color: rgba(223,248,243,.24); }
+        .hero-ring::before { border-color: rgba(245,217,139,.16); }
+        .hero-ring::after { border-color: rgba(223,248,243,.16); }
+        .hero-content {
+            max-width: 1100px;
+            padding: 46px 50px 54px;
+            border: 1px solid rgba(245,217,139,.22);
+            border-radius: 8px;
+            background: linear-gradient(145deg, rgba(5,24,19,.72), rgba(7,31,25,.38));
+            box-shadow: 0 30px 100px rgba(0,0,0,.28), inset 0 1px rgba(255,255,255,.06);
+            backdrop-filter: blur(7px);
+        }
+        .hero-eyebrow {
+            color: #f5d98b;
+            letter-spacing: 5px;
+            text-shadow: 0 0 24px rgba(245,217,139,.38);
+        }
+        .hero h1 {
+            color: #fff8e8;
+            text-shadow: 0 0 38px rgba(245,217,139,.20), 0 12px 65px rgba(0,0,0,.85);
+        }
+        .hero h1 span {
+            -webkit-text-stroke: 1px rgba(223,248,243,.72);
+            color: rgba(223,248,243,.16);
+            opacity: 1;
+        }
+        .hero-subtitle { color: #d0e0d7; }
+        .divider { color: #f5d98b; }
+        .divider::before, .divider::after {
+            background: linear-gradient(90deg, transparent, rgba(245,217,139,.8), transparent);
+        }
+        .winter-scene {
+            position: absolute; inset: 0; overflow: hidden; z-index: -1;
+            pointer-events: none;
+            background:
+                radial-gradient(ellipse at 50% 72%, rgba(245,190,105,.17), transparent 30%),
+                linear-gradient(180deg, #08241f 0%, #123c34 43%, #0b2922 72%, #111a2d 100%);
+        }
+        .aurora {
+            position: absolute; width: 75vw; height: 330px; top: 4%; left: 12%;
+            border-radius: 50%; filter: blur(48px); opacity: .27;
+            transform: rotate(-13deg);
+            background: linear-gradient(90deg, transparent, #2da987, #b3e8c9, #2c8c79, transparent);
+            animation: auroraWave 13s ease-in-out infinite alternate;
+        }
+        .aurora-two {
+            top: 14%; left: 40%; width: 55vw; height: 240px;
+            opacity: .17; animation-delay: -6s; transform: rotate(18deg);
+            background: linear-gradient(90deg, transparent, #d6a84f, #8ed7bc, transparent);
+        }
+        @keyframes auroraWave {
+            from { transform: translate3d(-4%,0,0) rotate(-13deg) scaleX(.9); }
+            to { transform: translate3d(5%,18px,0) rotate(-4deg) scaleX(1.12); }
+        }
+        .moon {
+            position: absolute; top: 12%; right: 17%; width: 76px; height: 76px; border-radius: 50%;
+            background: radial-gradient(circle at 35% 35%, #fffbe9, #f2dca5 62%, #b9a77b);
+            box-shadow: 0 0 35px rgba(255,244,205,.38), 0 0 110px rgba(255,244,205,.14);
+        }
+        .mountain {
+            position: absolute; bottom: 18%; width: 70%; height: 46%;
+            background: linear-gradient(145deg, #244e46, #0d2924 70%);
+            clip-path: polygon(0 100%, 36% 13%, 47% 39%, 64% 0, 100% 100%);
+            opacity: .78;
+        }
+        .mountain-back { left: -8%; bottom: 20%; transform: scale(1.15); opacity: .48; }
+        .mountain-front { right: -16%; bottom: 16%; transform: scaleX(-1) scale(1.05); }
+        .snow-ground {
+            position: absolute; left: -5%; right: -5%; bottom: -7%; height: 29%;
+            border-radius: 50% 50% 0 0;
+            background: linear-gradient(180deg, #e4f1e8, #a9c9bd 42%, #47776a 100%);
+            box-shadow: 0 -18px 70px rgba(223,248,243,.18);
+        }
+        .village-glow {
+            position: absolute; bottom: 19%; left: 30%; width: 40%; height: 140px;
+            background: radial-gradient(ellipse, rgba(255,190,95,.3), transparent 70%);
+            filter: blur(20px);
+        }
+        .cabin {
+            position: absolute; bottom: 22%; width: 145px; height: 105px;
+            background: linear-gradient(90deg, #5b3028, #8b4935 50%, #4a2925);
+            border: 2px solid rgba(245,217,139,.3);
+            box-shadow: 0 12px 35px rgba(0,0,0,.35);
+        }
+        .cabin::before {
+            content: ""; position: absolute; left: -18px; top: -57px; width: 175px; height: 80px;
+            background: linear-gradient(160deg, #f6f4e8 0 12%, #8d303b 13% 100%);
+            clip-path: polygon(50% 0, 100% 76%, 92% 82%, 50% 24%, 8% 82%, 0 76%);
+            filter: drop-shadow(0 6px 3px rgba(0,0,0,.25));
+        }
+        .cabin i, .cabin b {
+            position: absolute; bottom: 18px; width: 27px; height: 34px;
+            background: #ffd88b; box-shadow: 0 0 24px rgba(255,190,95,.85);
+            border: 4px solid #4c2b25;
+        }
+        .cabin i { left: 18px; }
+        .cabin b { right: 18px; }
+        .cabin span {
+            position: absolute; bottom: 0; left: 58px; width: 30px; height: 48px;
+            background: #34221e; border: 3px solid #d6a84f; border-bottom: 0;
+        }
+        .cabin-left { left: 13%; transform: scale(.83); }
+        .cabin-right { right: 12%; transform: scale(1.08); }
+        .pine {
+            position: absolute; bottom: 19%; width: 0; height: 0;
+            border-left: 65px solid transparent; border-right: 65px solid transparent;
+            border-bottom: 180px solid #0b3b30;
+            filter: drop-shadow(0 10px 14px rgba(0,0,0,.22));
+        }
+        .pine::before {
+            content: ""; position: absolute; left: -53px; top: 45px;
+            border-left: 53px solid transparent; border-right: 53px solid transparent;
+            border-bottom: 145px solid #155443;
+        }
+        .pine::after {
+            content: ""; position: absolute; left: -41px; top: 88px;
+            border-left: 41px solid transparent; border-right: 41px solid transparent;
+            border-bottom: 110px solid #1d6851;
+        }
+        .pine i {
+            position: absolute; z-index: 2; width: 8px; height: 8px; border-radius: 50%;
+            background: #f5d98b; box-shadow: 0 0 13px #f5d98b;
+        }
+        .pine i:nth-child(1) { left: -5px; top: 45px; }
+        .pine i:nth-child(2) { left: -38px; top: 105px; background: #b83b48; box-shadow: 0 0 12px #b83b48; }
+        .pine i:nth-child(3) { left: 28px; top: 130px; }
+        .pine-left { left: 5%; transform: scale(.85); }
+        .pine-right { right: 4%; transform: scale(1.02); }
+        .pine-center { left: 48%; bottom: 17%; transform: scale(.56); opacity: .85; }
+        .scene-lights {
+            position: absolute; top: 27%; left: 0; right: 0; text-align: center;
+            color: #f5d98b; letter-spacing: 8px; font-size: 17px;
+            text-shadow: 0 0 15px rgba(245,217,139,.9);
+            animation: twinkle 2.8s ease-in-out infinite alternate;
+        }
+        @keyframes twinkle { from { opacity: .35; } to { opacity: 1; } }
+        .scene-snow {
+            position: absolute; inset: 0;
+            background-image:
+                radial-gradient(2px 2px at 10% 20%, #fff 98%, transparent),
+                radial-gradient(2px 2px at 30% 70%, #fff 98%, transparent),
+                radial-gradient(3px 3px at 60% 30%, #fff 98%, transparent),
+                radial-gradient(2px 2px at 82% 60%, #fff 98%, transparent),
+                radial-gradient(2px 2px at 95% 15%, #fff 98%, transparent);
+            background-size: 240px 220px;
+            opacity: .45; animation: snowDrift 18s linear infinite;
+        }
+        .scene-snow-back { opacity: .22; background-size: 150px 170px; animation-duration: 27s; }
+        @keyframes snowDrift { from { transform: translateY(-80px); } to { transform: translateY(180px); } }
+        .section-label { color: #e7c777; }
+        .section-title { text-shadow: 0 8px 35px rgba(0,0,0,.35); }
+        .lore-panel, .stat, .realm-card, .treasury-card, .leader-card,
+        .spectator-card, .designer-card, .bot-card, .codex-item {
+            border-color: rgba(245,217,139,.2);
+            background: linear-gradient(145deg, rgba(17,65,52,.58), rgba(7,29,24,.72));
+            box-shadow: 0 20px 55px rgba(0,0,0,.18), inset 0 1px rgba(255,255,255,.035);
+            backdrop-filter: blur(8px);
+        }
+        .realm-card::after {
+            background: radial-gradient(circle, rgba(168,46,60,.2), transparent 70%);
+        }
+        .stat:hover, .realm-card:hover, .treasury-card:hover, .leader-card:hover,
+        .spectator-card:hover {
+            border-color: rgba(245,217,139,.55);
+            box-shadow: 0 28px 65px rgba(0,0,0,.32), 0 0 35px rgba(31,116,85,.16);
+        }
+        .event:hover { background: rgba(31,116,85,.13); }
+        .map-wrapper {
+            background:
+                radial-gradient(circle at center, rgba(31,116,85,.18), transparent 48%),
+                linear-gradient(145deg, #0b2821, #061711);
+            border-color: rgba(245,217,139,.3);
+        }
+        .map-wrapper::before {
+            background-image: linear-gradient(rgba(223,248,243,.06) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(223,248,243,.06) 1px, transparent 1px);
+        }
+        .final-cta {
+            background:
+                radial-gradient(ellipse at 50% 100%, rgba(31,116,85,.24), transparent 55%),
+                linear-gradient(180deg, transparent, rgba(168,46,60,.08), transparent);
+        }
+        footer {
+            background: rgba(3,16,13,.45);
+            border-color: rgba(245,217,139,.18);
+        }
+        #dust .dust {
+            background: #e7f6ef;
+            box-shadow: 0 0 7px rgba(223,248,243,.8);
+            width: 3px; height: 3px;
+        }
+        @media (max-width: 900px) {
+            .hero { min-height: 850px; }
+            .hero-content { padding: 38px 24px; width: calc(100% - 30px); }
+            .cabin-left { left: -8%; transform: scale(.62); }
+            .cabin-right { right: -9%; transform: scale(.72); }
+            .pine-left { left: -9%; transform: scale(.65); }
+            .pine-right { right: -10%; transform: scale(.72); }
+            .moon { right: 10%; top: 12%; width: 54px; height: 54px; }
+            .scene-lights { top: 19%; font-size: 12px; }
+        }
+        @media (max-width: 600px) {
+            .hero { min-height: 790px; }
+            .hero-content { padding: 34px 18px; }
+            .hero-eyebrow { font-size: 9px; letter-spacing: 3px; }
+            .cabin { bottom: 19%; transform: scale(.52); }
+            .cabin-left { left: -20%; }
+            .cabin-right { right: -22%; }
+            .pine-left { left: -18%; transform: scale(.5); }
+            .pine-right { right: -20%; transform: scale(.55); }
+            .pine-center { display: none; }
+            .snow-ground { height: 24%; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+        }
+
+    
+        /* =========================================================
+           WINTER NIGHT REFINEMENT — ICY BLUE / CRANBERRY / GOLD
+        ========================================================= */
+        body {
+            background:
+                radial-gradient(ellipse at 50% -12%, rgba(103,139,205,.28), transparent 42%),
+                radial-gradient(ellipse at 8% 38%, rgba(157,54,79,.16), transparent 32%),
+                radial-gradient(ellipse at 92% 68%, rgba(74,105,160,.14), transparent 35%),
+                linear-gradient(180deg, #080f20 0%, #0c1427 48%, #090f1d 100%);
+        }
+        body::before {
+            opacity: .52;
+        }
+        .christmas-vignette {
+            box-shadow:
+                inset 0 0 190px rgba(5,10,24,.55),
+                inset 0 0 90px rgba(169,66,87,.10);
+        }
+        .hero::before {
+            background: radial-gradient(circle, rgba(115,153,213,.23), rgba(174,75,95,.07) 42%, transparent 70%);
+        }
+        .hero-ring {
+            border-color: rgba(205,220,248,.18);
+        }
+        .hero-ring::before,
+        .hero-ring::after {
+            border-color: rgba(210,225,255,.13);
+        }
+        .hero h1 {
+            text-shadow: 0 0 34px rgba(127,162,218,.22), 0 10px 50px rgba(0,0,0,.9);
+        }
+        .hero h1 span {
+            -webkit-text-stroke-color: rgba(238,207,145,.72);
+        }
+        .nav-links a { color: #b4bfd2; }
+        .nav-discord { background: rgba(103,139,205,.12); }
+        .nav-discord:hover { color: #111a2d !important; }
+        .section-label, .hero-eyebrow { color: #e5c47f; }
+        .ornament { filter: drop-shadow(0 0 10px rgba(214,168,79,.42)); }
+        .snowy {
+            text-shadow: 0 0 14px rgba(195,218,255,.52), 0 0 28px rgba(157,54,79,.16);
+        }
+        .nav-crown { filter: drop-shadow(0 0 10px rgba(214,168,79,.52)); }
+        .nav-discord:hover, .hero-actions a:hover, button:hover {
+            box-shadow: 0 0 28px rgba(133,164,215,.22), 0 0 18px rgba(185,71,90,.12);
+        }
+        .hero-subtitle, .section-description { color: #b5c0d2; }
+        .hero-actions a, .nav-discord, .card, .feature-card, .event-card,
+        .treasury-card, .realm-card {
+            backdrop-filter: blur(14px);
+        }
+        .card, .feature-card, .event-card, .treasury-card, .realm-card {
+            border-color: rgba(190,210,245,.13);
+            box-shadow: 0 18px 55px rgba(0,0,0,.28);
+        }
+        .card:hover, .feature-card:hover, .event-card:hover,
+        .treasury-card:hover, .realm-card:hover {
+            border-color: rgba(229,196,127,.42);
+            transform: translateY(-5px);
+        }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+        }
+
     </style>
 </head>
 
 
 <body>
 
-    <div class="halloween-bats" aria-hidden="true">🦇 🦇 🦇</div>
-    <div class="halloween-vignette" aria-hidden="true"></div>
+    <div class="christmas-bats" aria-hidden="true">🦌 🦌 🦌</div>
+    <div class="christmas-vignette" aria-hidden="true"></div>
     <div id="dust"></div>
     <div id="mouseLight"></div>
 
@@ -2456,7 +2780,7 @@
 
         <a href="#top" class="nav-logo">
 
-            <span class="nav-crown">🎃</span>
+            <span class="nav-crown">🎄</span>
 
             <span>
                 LUREX KINGDOM
@@ -2496,7 +2820,7 @@
             </a>
 
             <a
-                href="https://discord.gg/WWnjfh5tB"
+                href="https://discord.gg/vPpzh96uy"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="nav-discord"
@@ -2517,13 +2841,30 @@
         ====================================================== -->
 
         <section class="hero">
+            <div class="winter-scene" aria-hidden="true">
+                <div class="aurora aurora-one"></div>
+                <div class="aurora aurora-two"></div>
+                <div class="moon"></div>
+                <div class="scene-snow scene-snow-back"></div>
+                <div class="mountain mountain-back"></div>
+                <div class="mountain mountain-front"></div>
+                <div class="village-glow"></div>
+                <div class="cabin cabin-left"><i></i><b></b><span></span></div>
+                <div class="cabin cabin-right"><i></i><b></b><span></span></div>
+                <div class="pine pine-left"><i></i><i></i><i></i></div>
+                <div class="pine pine-right"><i></i><i></i><i></i></div>
+                <div class="pine pine-center"><i></i><i></i><i></i></div>
+                <div class="snow-ground"></div>
+                <div class="scene-lights">✦　●　✦　●　✦　●　✦</div>
+            </div>
+
 
             <div class="hero-ring"></div>
 
             <div class="hero-content">
 
                 <div class="hero-eyebrow">
-                    🎃 WELCOME TO THE HAUNTED KINGDOM 👻
+                    🎄 WELCOME TO THE CHRISTMAS KINGDOM ❄️
                 </div>
 
 
@@ -2557,19 +2898,19 @@
                 <div class="hero-actions">
 
                     <a
-                        href="https://discord.gg/WWnjfh5tB"
+                        href="https://discord.gg/vPpzh96uy"
                         target="_blank"
                         rel="noopener noreferrer"
                         class="btn btn-gold"
                     >
-                        ENTER 🎃 THE HAUNTED KINGDOM
+                        ENTER 🎄 THE CHRISTMAS KINGDOM
                     </a>
 
                     <a
                         href="#about"
                         class="btn btn-outline"
                     >
-                        EXPLORE 👻 THE HAUNTED REALM
+                        EXPLORE THE WINTER REALM
                     </a>
 
                 </div>
@@ -2578,7 +2919,7 @@
 
 
             <div class="hero-scroll">
-                DESCEND INTO THE DARKNESS 🦇
+                WELCOME TO THE WINTER WONDERLAND 🦌
             </div>
 
         </section>
@@ -2591,7 +2932,7 @@
         <section id="about">
 
             <div class="section-label">
-                🎃 THE HAUNTED KINGDOM
+                🎄 THE CHRISTMAS KINGDOM
             </div>
 
             <h2 class="section-title reveal">
@@ -2642,7 +2983,7 @@
                         </div>
 
                         <div class="stat-label">
-                            🎃 ONE KINGDOM
+                            🎄 ONE KINGDOM
                         </div>
 
                     </div>
@@ -2668,7 +3009,7 @@
                         </div>
 
                         <div class="stat-label">
-                            👻 COMMUNITY
+                            ❄️ COMMUNITY
                         </div>
 
                     </div>
@@ -2681,7 +3022,7 @@
                         </div>
 
                         <div class="stat-label">
-                            🦇 ROYAL ENERGY
+                            🦌 ROYAL ENERGY
                         </div>
 
                     </div>
@@ -2694,7 +3035,7 @@
 
 
         <div class="divider">
-            <span>🕸️</span>
+            <span>🎁</span>
         </div>
 
 
@@ -2705,11 +3046,11 @@
         <section id="realm">
 
             <div class="section-label">
-                🕷️ WHAT AWAITS
+                ✨ WHAT AWAITS
             </div>
 
             <h2 class="section-title reveal">
-                ENTER 👻 THE HAUNTED REALM.
+                ENTER ❄️ THE WINTER REALM.
             </h2>
 
             <p class="section-description reveal">
@@ -2729,10 +3070,10 @@
                         01
                     </div>
 
-                    <div class="realm-icon">👻</div>
+                    <div class="realm-icon">❄️</div>
 
                     <h3>
-                        👻 COMMUNITY
+                        ❄️ COMMUNITY
                     </h3>
 
                     <p>
@@ -2753,7 +3094,7 @@
                     <div class="realm-icon">🪓</div>
 
                     <h3>
-                        🎃 EVENTS
+                        🎄 EVENTS
                     </h3>
 
                     <p>
@@ -2771,10 +3112,10 @@
                         03
                     </div>
 
-                    <div class="realm-icon">🎃</div>
+                    <div class="realm-icon">🎄</div>
 
                     <h3>
-                        💀 REWARDS
+                        ⛄ REWARDS
                     </h3>
 
                     <p>
@@ -2800,11 +3141,11 @@
         >
 
             <div class="section-label">
-                💀 THE HAUNTED TREASURY
+                ⛄ THE FESTIVE TREASURY
             </div>
 
             <h2 class="section-title reveal">
-                💀 REWARDS AWAIT.
+                ⛄ REWARDS AWAIT.
             </h2>
 
             <p class="section-description reveal">
@@ -2845,7 +3186,7 @@
                     </div>
 
                     <h3>
-                        SPECIAL 💀 REWARDS
+                        SPECIAL ⛄ REWARDS
                     </h3>
 
                     <p>
@@ -2864,7 +3205,7 @@
                     </div>
 
                     <h3>
-                        👻 COMMUNITY MOMENTS
+                        ❄️ COMMUNITY MOMENTS
                     </h3>
 
                     <p>
@@ -2881,7 +3222,7 @@
 
 
         <!-- =====================================================
-             🎃 EVENTS
+             🎄 EVENTS
         ====================================================== -->
 
         <section id="events">
@@ -2891,7 +3232,7 @@
             </div>
 
             <h2 class="section-title reveal">
-                🎃 THE HAUNTED KINGDOM NEVER SLEEPS.
+                🎄 THE CHRISTMAS KINGDOM NEVER SLEEPS.
             </h2>
 
             <p class="section-description reveal">
@@ -2924,7 +3265,7 @@
                     </div>
 
                     <div class="event-tag">
-                        👻 COMMUNITY
+                        ❄️ COMMUNITY
                     </div>
 
                 </div>
@@ -3022,7 +3363,7 @@
 
 
                 <div class="map-point point-one">
-                    👻 COMMUNITY
+                    ❄️ COMMUNITY
                 </div>
 
                 <div class="map-point point-two">
@@ -3030,7 +3371,7 @@
                 </div>
 
                 <div class="map-point point-three">
-                    🎃 EVENTS
+                    🎄 EVENTS
                 </div>
 
                 <div class="map-point point-four">
@@ -3043,7 +3384,7 @@
 
 
         <div class="divider">
-            <span>🕸️</span>
+            <span>🎁</span>
         </div>
 
 
@@ -3321,7 +3662,7 @@
 
 
         <div class="divider">
-            <span>🕸️</span>
+            <span>🎁</span>
         </div>
        
 
@@ -3340,7 +3681,7 @@
             </div>
 
             <h2 class="section-title reveal">
-                THE ART BEHIND 🎃 THE HAUNTED KINGDOM.
+                THE ART BEHIND 🎄 THE CHRISTMAS KINGDOM.
             </h2>
 
             <p class="section-description reveal">
@@ -3446,11 +3787,11 @@
         <section id="codex">
 
             <div class="section-label">
-                🎃 THE HAUNTED KINGDOM CODEX
+                🎄 THE WINTER KINGDOM CODEX
             </div>
 
             <h2 class="section-title reveal">
-                THE RULES OF 👻 THE HAUNTED REALM.
+                THE RULES OF THE WINTER REALM.
             </h2>
 
             <p class="section-description reveal">
@@ -3491,7 +3832,7 @@
                     </div>
 
                     <h3>
-                        👻 COMMUNITY
+                        ❄️ COMMUNITY
                     </h3>
 
                     <p>
@@ -3539,13 +3880,13 @@
             <div class="final-content">
 
                 <div class="section-label">
-                    THE GATES ARE OPEN
+                    A WINTER WELCOME AWAITS
                 </div>
 
                 <h2>
 
-                    CLAIM<br>
-                    YOUR PLACE.
+                    MAKE<br>
+                    THIS YOUR KINGDOM.
 
                 </h2>
 
@@ -3558,12 +3899,12 @@
                 </p>
 
                 <a
-                    href="https://discord.gg/WWnjfh5tB"
+                    href="https://discord.gg/vPpzh96uy"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="btn btn-gold"
                 >
-                    JOIN LUREX KINGDOM
+                    JOIN THE FESTIVE KINGDOM
                 </a>
 
             </div>
@@ -3578,14 +3919,14 @@
     ========================================================= -->
 
     <footer>
-            <span aria-hidden="true">🎃 👻 🕷️ 🦇</span>
+            <span aria-hidden="true">🎄 ❄️ ✨ 🦌</span>
 
         <div>
             © 2026 <strong>LUREX KINGDOM</strong>
         </div>
 
         <div>
-            BUILT FOR 👻 THE HAUNTED REALM ✦
+            BUILT FOR THE WINTER REALM ✦
         </div>
 
     </footer>
@@ -3599,7 +3940,7 @@
 
 
         /* =====================================================
-           GOLD DUST
+           SNOWFALL
         ====================================================== */
 
         const dustContainer =
@@ -3821,41 +4162,41 @@
 
 
         /* =====================================================
-           HALLOWEEN PARTICLES 🎃🕷️
+           CHRISTMAS SNOWFALL ❄️
         ====================================================== */
 
-        const spookySymbols = ["🎃", "👻", "🕷️", "🦇", "🕸️", "💀"];
-        const spookyLayer = document.createElement("div");
-        spookyLayer.id = "spookyParticles";
-        spookyLayer.style.cssText =
+        const snowySymbols = ["🎄", "❄️", "✨", "🦌", "🎁", "⛄"];
+        const snowyLayer = document.createElement("div");
+        snowyLayer.id = "snowyParticles";
+        snowyLayer.style.cssText =
             "position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0;";
-        document.body.appendChild(spookyLayer);
+        document.body.appendChild(snowyLayer);
 
         for (let i = 0; i < 22; i++) {
             const particle = document.createElement("span");
             particle.textContent =
-                spookySymbols[Math.floor(Math.random() * spookySymbols.length)];
+                snowySymbols[Math.floor(Math.random() * snowySymbols.length)];
             particle.style.position = "absolute";
             particle.style.left = Math.random() * 100 + "vw";
             particle.style.top = "-40px";
             particle.style.fontSize = (12 + Math.random() * 14) + "px";
             particle.style.opacity = (0.08 + Math.random() * 0.20).toFixed(2);
             particle.style.animation =
-                `halloweenFall ${8 + Math.random() * 12}s linear ${Math.random() * 8}s infinite`;
-            spookyLayer.appendChild(particle);
+                `christmasFall ${8 + Math.random() * 12}s linear ${Math.random() * 8}s infinite`;
+            snowyLayer.appendChild(particle);
         }
 
-        const spookyStyle = document.createElement("style");
-        spookyStyle.textContent = `
-            @keyframes halloweenFall {
+        const snowyStyle = document.createElement("style");
+        snowyStyle.textContent = `
+            @keyframes christmasFall {
                 0% { transform: translateY(-50px) rotate(0deg); }
                 100% { transform: translateY(110vh) rotate(360deg); }
             }
         `;
-        document.head.appendChild(spookyStyle);
+        document.head.appendChild(snowyStyle);
 
         /* =====================================================
-           RANDOM GOLD GLITCH
+           GENTLE CHRISTMAS SHIMMER
         ====================================================== */
 
         const heroTitle =
@@ -3872,7 +4213,7 @@
                 heroTitle.style.textShadow =
                     `
                     0 0 ${20 + Math.random() * 20}px
-                    rgba(255,117,24,.15),
+                    rgba(245,217,139,.22),
                     0 10px 50px
                     rgba(0,0,0,.9)
                     `;

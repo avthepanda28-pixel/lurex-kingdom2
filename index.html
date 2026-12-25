@@ -377,6 +377,11 @@ nav.main-nav a:hover,nav.main-nav a.active{background:var(--gold);color:var(--in
 .profile h3{font-size:clamp(2.6rem,5vw,3.8rem);color:var(--ink);margin-bottom:14px}
 .profile p{max-width:400px;margin:0 auto;font-size:1.01rem;font-weight:500}
 .mini-rule{width:64px;height:5px;border-radius:3px;background:var(--gold);border:1.5px solid var(--ink);margin:26px auto 0}
+.star-ornament{display:block;margin:22px auto 0;font-size:38px;line-height:1;text-align:center;
+  color:var(--gold);text-shadow:2.5px 2.5px 0 var(--ink);
+  animation:starTwinkle 2.8s ease-in-out infinite}
+@keyframes starTwinkle{0%,100%{transform:scale(1) rotate(0deg)}50%{transform:scale(1.18) rotate(22deg)}}
+.taza-card .star-ornament{margin:-4px auto 24px}
 
 /* ---------- spectator ---------- */
 .spectator-zone{background:
@@ -794,7 +799,7 @@ footer{background:var(--navy);border-top:3px solid var(--ink);position:relative;
         </div>
         <h3>Dominick</h3>
         <p>One of the founders behind Lurex Kingdom and its royal foundation.</p>
-        <div class="mini-rule" aria-hidden="true"></div>
+        <div class="star-ornament" aria-hidden="true">✦</div>
       </article>
       <article class="card profile reveal tilt" style="--rd:.14s">
         <div class="portrait">
@@ -803,7 +808,7 @@ footer{background:var(--navy);border-top:3px solid var(--ink);position:relative;
         </div>
         <h3>Skylar</h3>
         <p>One of the founders helping shape the identity and future of the Kingdom.</p>
-        <div class="mini-rule" aria-hidden="true"></div>
+        <div class="star-ornament" aria-hidden="true">✦</div>
       </article>
     </div>
 
@@ -823,7 +828,7 @@ footer{background:var(--navy);border-top:3px solid var(--ink);position:relative;
         </div>
         <h3>Cheeto</h3>
         <p>Owner of Lurex Kingdom, helping lead and manage the community.</p>
-        <div class="mini-rule" aria-hidden="true"></div>
+        <div class="star-ornament" aria-hidden="true">✦</div>
       </article>
       <article class="card profile reveal tilt" style="--rd:.14s">
         <div class="portrait">
@@ -832,7 +837,7 @@ footer{background:var(--navy);border-top:3px solid var(--ink);position:relative;
         </div>
         <h3>Meowly</h3>
         <p>Owner of Lurex Kingdom, helping guide the community and its direction.</p>
-        <div class="mini-rule" aria-hidden="true"></div>
+        <div class="star-ornament" aria-hidden="true">✦</div>
       </article>
     </div>
   </div>
@@ -881,6 +886,7 @@ footer{background:var(--navy);border-top:3px solid var(--ink);position:relative;
         <h3>Taza</h3>
         <p class="taza-sub">Graphic Designer &amp; Digital Artist</p>
         <p>Appreciate her work for the server, customizing the banner, profile and much more. She's very skilled at what she does. If you need a designer for something, feel free to ask her.</p>
+        <div class="star-ornament" aria-hidden="true">✦</div>
         <span class="handle">✦ @TAZA_a_p</span>
       </div>
     </article>
